@@ -1,0 +1,1 @@
+{"mappings":"ACCA","sources":["index.ea69e236.css","src/styles/reset.css"],"sourcesContent":["html, body {\n  margin: 0;\n  padding: 0;\n}\n/*# sourceMappingURL=index.ea69e236.css.map */\n","/* add styles here */\nhtml,\nbody {\n  margin: 0;\n  padding: 0;\n}\n"],"names":[],"version":3,"file":"index.ea69e236.css.map"}
